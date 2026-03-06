@@ -1,0 +1,177 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #132a3a;
+  background: radial-gradient(circle at top left, #f7fbff 0%, #e8f0f6 45%, #dae5ee 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  min-height: 100vh;
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 1rem;
+}
+
+.left-panel,
+.chat-panel {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #c4d5e1;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(14, 44, 67, 0.1);
+}
+
+.left-panel {
+  padding: 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.subtitle {
+  margin-top: 0.4rem;
+  color: #446275;
+  font-size: 0.92rem;
+}
+
+.status-card {
+  margin-top: 1rem;
+  background: #eff6fb;
+  border: 1px solid #d2e2ef;
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.status-card p {
+  margin: 0.25rem 0;
+}
+
+.composer {
+  margin-top: 1rem;
+}
+
+.composer textarea {
+  width: 100%;
+  border: 1px solid #b2c8d8;
+  border-radius: 10px;
+  resize: vertical;
+  padding: 0.7rem;
+  font-size: 0.95rem;
+}
+
+.actions {
+  margin-top: 0.6rem;
+  display: flex;
+  gap: 0.6rem;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  background: #0d78b5;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.65rem 0.9rem;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #607d92;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  background: #99b7cb;
+}
+
+.error {
+  color: #a02020;
+  margin-top: 0.8rem;
+}
+
+.chat-panel {
+  padding: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+}
+
+.empty {
+  color: #496578;
+}
+
+.message {
+  padding: 0.8rem 0.95rem;
+  border-radius: 12px;
+  margin-bottom: 0.8rem;
+  max-width: 90%;
+}
+
+.message header {
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.message p {
+  margin: 0;
+  white-space: pre-wrap;
+  line-height: 1.4;
+}
+
+.message.user {
+  margin-left: auto;
+  background: #dff1ff;
+}
+
+.message.assistant {
+  background: #f3f6f9;
+}
+
+.sources {
+  margin-top: 0.75rem;
+}
+
+.sources h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.88rem;
+}
+
+.sources ul,
+.trace-list {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.sources a {
+  color: #0d5f90;
+}
+
+details {
+  margin-top: 0.6rem;
+}
+
+summary {
+  cursor: pointer;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 960px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-panel {
+    max-height: none;
+  }
+}

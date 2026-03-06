@@ -1,0 +1,167 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #102630;
+  background: linear-gradient(135deg, #f9fcff 0%, #e9f3f7 48%, #d5e5ea 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  min-height: 100vh;
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 1rem;
+}
+
+.control-panel,
+.chat-panel {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #c7d8de;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(16, 42, 50, 0.1);
+}
+
+.control-panel {
+  padding: 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.55rem;
+}
+
+.subtitle {
+  margin: 0.45rem 0 0;
+  color: #40606d;
+  font-size: 0.92rem;
+}
+
+.status-card {
+  margin-top: 1rem;
+  border: 1px solid #d3e3e9;
+  border-radius: 10px;
+  background: #eef6fa;
+  padding: 0.75rem;
+}
+
+.status-card p {
+  margin: 0.25rem 0;
+}
+
+.actions-grid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.text-input-card {
+  margin-top: 1rem;
+}
+
+.text-input-card label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+textarea {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #b8cbd3;
+  padding: 0.65rem;
+  resize: vertical;
+  font-size: 0.95rem;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 0.65rem 0.85rem;
+  font-weight: 700;
+  background: #1572a1;
+  color: #fff;
+  cursor: pointer;
+}
+
+.text-input-card button {
+  margin-top: 0.55rem;
+  width: 100%;
+}
+
+button.secondary {
+  background: #607d92;
+}
+
+button.ghost {
+  background: #0f4f6f;
+  grid-column: 1 / span 2;
+}
+
+button:disabled {
+  background: #9bb5c4;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #a22222;
+  margin-top: 0.7rem;
+}
+
+.chat-panel {
+  padding: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+}
+
+.empty {
+  color: #466370;
+}
+
+.message {
+  padding: 0.8rem 0.95rem;
+  border-radius: 12px;
+  margin-bottom: 0.75rem;
+  max-width: 92%;
+}
+
+.message header {
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.message p {
+  margin: 0;
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+.message.user {
+  margin-left: auto;
+  background: #dff3ff;
+}
+
+.message.assistant {
+  background: #f2f6f8;
+}
+
+@media (max-width: 960px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-panel {
+    max-height: none;
+  }
+}
